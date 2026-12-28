@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ucom ONT Admin Panel Keygen</title>
+  <meta name="description" content="Generate the admin password for your Ucom ONT terminal from its serial number, entirely in your browser.">
+  <meta name="theme-color" content="#f4f7fb">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563eb'/%3E%3Ccircle cx='25' cy='25' r='9' fill='none' stroke='white' stroke-width='4'/%3E%3Cpath d='M31 31l14 14M38 38l4-4M42 42l4-4' fill='none' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <script>
+    (function () {
+      var theme = null;
+      try {
+        theme = localStorage.getItem("ucom-keygen-theme");
+      } catch (error) {
+        theme = null;
+      }
+
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+
+      document.documentElement.dataset.theme = theme;
+
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) {
+        meta.setAttribute("content", theme === "dark" ? "#080d18" : "#f4f7fb");
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="brand" aria-hidden="true">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="8.5" cy="8.5" r="4.5" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M11.7 11.7 21 21M16.2 16.2l2.1-2.1M18.3 18.3l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Ucom ONT</span>
+        </span>
+      </div>
+
+      <div class="toolbar">
+        <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="language">
+          <button type="button" data-lang="en" lang="en" aria-pressed="true" title="English">EN</button>
+          <button type="button" data-lang="ru" lang="ru" aria-pressed="false" title="Русский">RU</button>
+          <button type="button" data-lang="hy" lang="hy" aria-pressed="false" title="Հայերեն">HY</button>
+        </div>
+
+        <button class="icon-button audio-toggle" id="audio-toggle" type="button" aria-label="Play music" title="Play music" hidden>
+          <svg class="icon-pause" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="7" y="5" width="3.5" height="14" rx="1" fill="currentColor"/>
+            <rect x="13.5" y="5" width="3.5" height="14" rx="1" fill="currentColor"/>
+          </svg>
+          <svg class="icon-play" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/>
+          </svg>
+        </button>
+
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="card" aria-labelledby="page-title">
+        <div class="intro">
+          <h1 id="page-title">Ucom ONT Admin Panel Keygen</h1>
+          <p class="tagline" data-i18n="tagline">Generate the administrator password for your Ucom ONT terminal from its serial number.</p>
+        </div>
+
+        <form class="keygen-form" id="keygen-form" novalidate>
+          <label class="field-label" for="serial" data-i18n="serialLabel">Serial number</label>
+
+          <div class="input-row">
+            <input
+              id="serial"
+              name="serial"
+              type="text"
+              inputmode="text"
+              autocomplete="off"
+              autocapitalize="off"
+              autocorrect="off"
+              spellcheck="false"
+              maxlength="64"
+              placeholder="CIGG123456ab"
+              data-i18n-placeholder="placeholder"
+              aria-describedby="serial-hint serial-error"
+              required
+            >
+            <button class="primary" type="submit">
+              <span data-i18n="generate">Generate password</span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <p class="hint" id="serial-hint">
+            <span data-i18n="hint">The serial number must start with CIGG.</span>
+          </p>
+
+          <p class="error" id="serial-error" role="alert" hidden>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M12 7.5v5M12 16.5h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span data-i18n="errorInvalid">Invalid serial number</span>
+          </p>
+        </form>
+
+        <section class="result" id="result" aria-labelledby="result-title" aria-live="polite" hidden>
+          <h2 id="result-title" data-i18n="resultTitle">Admin credentials</h2>
+          <p class="result-note" data-i18n="resultNote">Sign in to your ONT admin panel with these credentials.</p>
+
+          <div class="credentials">
+            <div class="credential">
+              <span class="credential-label" data-i18n="username">Username</span>
+              <div class="value-row">
+                <output class="credential-value" id="username-output">admin</output>
+                <button class="copy" type="button" data-copy-target="username-output">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" stroke="currentColor" stroke-width="1.8"/>
+                  </svg>
+                  <span data-i18n="copy">Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="credential">
+              <span class="credential-label" data-i18n="password">Password</span>
+              <div class="value-row">
+                <output class="credential-value password-value" id="password-output"></output>
+                <button class="copy" type="button" data-copy-target="password-output">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" stroke="currentColor" stroke-width="1.8"/>
+                  </svg>
+                  <span data-i18n="copy">Copy</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 3 5 6v5c0 4.4 3 8.5 7 9.5 4-1 7-5.1 7-9.5V6l-7-3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+        <path d="m9.2 12 1.9 1.9 3.8-3.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p><span data-i18n="privacy">All calculations run locally in your browser. Your serial number never leaves this device.</span></p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <audio id="keygen-audio" src="keygen.ogg" preload="none" hidden></audio>
+
+  <script src="keygen.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
