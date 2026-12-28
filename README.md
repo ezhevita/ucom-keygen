@@ -1,7 +1,10 @@
 # Ucom ONT Admin Panel Keygen
 
 A static app that generates password for the `admin` account for a Ucom ONT terminal from its serial number. Works completely offline.
+
 The keygen algorithm was reverse-engineered manually and frontend was written by DeepSeek V4.1 Flash since I couldn't be bothered.
+
+Hosted version is available at https://ezhevita.dev/ucom-keygen
 
 ## Usage
 
